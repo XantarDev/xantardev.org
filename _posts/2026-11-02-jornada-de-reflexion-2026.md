@@ -39,11 +39,21 @@ Como siempre, nos juntaremos para lo que mejor sabemos hacer:
 - **10:15.- Recepción y bienvenida**
 - **10:30.- De gestionar tareas a gestionar ideas con la ayuda de la IA — [Lorena Méndez Otero](https://www.linkedin.com/in/lorenamendezotero/)**
   En esta charla exploraremos cómo la inteligencia artificial está transformando la forma en la que gestionamos proyectos, conectando agentes de IA y servidores MCP con herramientas de nuestro día a día. A través de ejemplos prácticos, veremos cómo podemos interactuar en lenguaje natural con Azure DevOps para consultar el estado de nuestros proyectos, generar automáticamente diagramas con Draw.io, actualizar PowerPoints e incluso analizar y actualizar informes en Power BI y Microsoft Fabric. Aprovechando la IA como un asistente capaz de consultar información, conectar sistemas y ejecutar acciones. Evolucionar de la gestión manual de tareas a una gestión más inteligente.
+<figure class="wp-block-image aligncenter size-large is-resized"><a href="{{ '/wp-content/uploads/2026/11/2026_11_28_xantardev_reflexion_tech_ponente_lorena.jpg' | relative_url }}"><img src="{{ '/wp-content/uploads/2026/11/2026_11_28_xantardev_reflexion_tech_ponente_lorena.jpg' | relative_url }}" alt="" class="wp-image-762" style="width:500px"></a></figure>
+
+
 - **11:15.- Café y networking ☕**
+<figure class="wp-block-image size-large is-resized"><a href="{{ '/wp-content/uploads/2026/11/mews.png' | relative_url }}"><img src="{{ '/wp-content/uploads/2026/11/mews.png' | relative_url }}" alt="" class="wp-image-735" style="width:477px;height:auto"></a></figure>
+  
 - **12:00.- Como ser un líder y no un jefe en desarrollo de software. — [Curro Raya](https://linkedin.com/in/curroraya)**
   Ser un jefe es facil, ser un lider no, pero todos podemos ser lideres y hacer que un equipo de gente normal sea un equipo de champions.
+<figure class="wp-block-image aligncenter size-large is-resized"><a href="{{ '/wp-content/uploads/2026/11/2026_11_28_xantardev_reflexion_tech_ponente_curro.jpg' | relative_url }}"><img src="{{ '/wp-content/uploads/2026/11/2026_11_28_xantardev_reflexion_tech_ponente_curro.jpg' | relative_url }}" alt="" class="wp-image-762" style="width:500px"></a></figure>
+
 - **12:45.- Aspire + IA Boost the Developer Loop — [Unai Zorrilla Castro](https://x.com/_unaizc_)**
   En esta charla veremos como podemos unir Aspire con herramientas de IA para mejorar nuestros Developer Loop de una forma sencilla.
+  C:\projects\xantardev.org\wp-content\uploads\2026\11\2026_11_28_xantardev_reflexion_tech_ponente_unai.jpg
+<figure class="wp-block-image aligncenter size-large is-resized"><a href="{{ '/wp-content/uploads/2026/11/2026_11_28_xantardev_reflexion_tech_ponente_unai.jpg' | relative_url }}"><img src="{{ '/wp-content/uploads/2026/11/2026_11_28_xantardev_reflexion_tech_ponente_unai.jpg' | relative_url }}" alt="" class="wp-image-762" style="width:500px"></a></figure>
+
 - **13:30.- 🎉 Cierre, despedida. ¡Networking!**
 
 ## NETWORKING
