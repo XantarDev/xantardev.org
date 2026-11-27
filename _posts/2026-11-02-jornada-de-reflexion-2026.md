@@ -43,7 +43,7 @@ Como siempre, nos juntaremos para lo que mejor sabemos hacer:
 
 
 - **11:15.- Café y networking ☕**
-<figure class="wp-block-image size-large is-resized"><a href="{{ '/wp-content/uploads/2026/11/mews.png' | relative_url }}"><img src="{{ '/wp-content/uploads/2026/11/mews.png' | relative_url }}" alt="" class="wp-image-735" style="width:477px;height:auto"></a></figure>
+<figure class="wp-block-image size-large is-resized"><a href="https://www.mews.com"><img src="{{ '/wp-content/uploads/2026/11/mews.png' | relative_url }}" alt="" class="wp-image-735" style="width:477px;height:auto"></a></figure>
   
 - **12:00.- Como ser un líder y no un jefe en desarrollo de software. — [Curro Raya](https://linkedin.com/in/curroraya)**
   Ser un jefe es facil, ser un lider no, pero todos podemos ser lideres y hacer que un equipo de gente normal sea un equipo de champions.
